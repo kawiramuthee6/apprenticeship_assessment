@@ -1,0 +1,14 @@
+<!-- Explain how you would optimize a page that loads too slowly. 
+Mention at least three causes and how you’d fix each. -->
+
+(a) First, I always check for huge images. This is probably the most common problem. People just upload super high-res photos straight from their camera, and the browser has to load this massive file that's way bigger than it needs to be.
+
+To fix this, I would compress the images with tools like ShortPixel or just run them through Photoshop's compress feature. This makes the file size way smaller without making the picture look bad on a screen. Sometimes I also change the image format to something lighetr,but will produce clear images.
+
+(b), Another big thing is when the site is just cluttered with too much stuff.Things like unnecessary plugins, widgets, and code that you don't even really need. Every extra thing is another request the browser has to make, and that really bogs everything down.
+
+To fix this,I would go in and do a  cleanup.Deactivate and delete any plugins I'm not using, old pages or posts that aren't needed anymore. 
+
+(c), Finally, one of the easiest wins is to turn on caching. Without caching, every time a new person visits your site, the server has to build the entire page from scratch, over and over again. That's a lot of work and it's super slow for everyone.
+
+My fix for this it to just enable browser caching.This saves a static version of your page. So when someone visits, it just shows them that saved version instead of building it fresh every single time. It makes repeat visits crazy fast.

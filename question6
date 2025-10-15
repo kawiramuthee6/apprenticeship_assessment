@@ -1,0 +1,11 @@
+Question 6:
+ Explain how you would use Git to collaborate on a team project with other developers.
+Fork or clone a repo shared bby one of the team members. Then create a separate branch for the tasks to prevent any conflicts with the main branch. Make my changes and only commit on my feature branch,then git pull to make sure im uptodate with main branch......then push changes. Later I will create a pull request to propose a merging after the team has reviewed the changes.
+
+ Mention at least:
+●	One common Git command you use often.
+Definitely git status to check what I have done so far.
+
+●	One problem you’ve faced while using Git and how you solved it.
+
+I've encountered the issue of working in the wrong Git repository or directory, which led to confusion when my changes weren't being tracked properly. I now always double-check with git status first to see which repo I'm in before making any changes.
